@@ -1,0 +1,6 @@
+streamlit
+pandas
+numpy
+plotly
+simpy
+opencv-python-headless
